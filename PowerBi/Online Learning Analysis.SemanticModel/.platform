@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Online Learning Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5c6a87d7-d04a-49c0-b48c-d75ae70ea574"
+  }
+}

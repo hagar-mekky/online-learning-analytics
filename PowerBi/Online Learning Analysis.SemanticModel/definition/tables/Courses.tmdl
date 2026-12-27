@@ -1,0 +1,65 @@
+table Courses
+	lineageTag: 46204cc3-ad67-4e94-93ca-a193421c33d7
+
+	measure 'Total Courses' =
+			
+			DISTINCTCOUNT(Courses[CourseID])
+		formatString: 0
+		lineageTag: d2ec26a5-3603-4dc2-a960-e1660f7cbbde
+
+	column CourseID
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bbd0cbc-c302-457d-973f-40adbfc23cff
+		summarizeBy: none
+		sourceColumn: CourseID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CourseName
+		dataType: string
+		lineageTag: fb840226-0fa6-4ed7-afcd-d95c38a30498
+		summarizeBy: none
+		sourceColumn: CourseName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Instructor
+		dataType: string
+		lineageTag: d980131c-5be0-41a2-a6eb-9c279e1604ef
+		summarizeBy: none
+		sourceColumn: Instructor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: e61520a1-5c0b-41fb-aef6-08ca11d5ec83
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column DurationHrs
+		dataType: int64
+		formatString: 0
+		lineageTag: d1fbc096-4843-4be3-916b-4e6f7b1eb731
+		summarizeBy: none
+		sourceColumn: DurationHrs
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Courses = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Hagoora", "OnlineLearningDB"),
+				    dbo_Courses = Source{[Schema="dbo",Item="Courses"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(dbo_Courses,{"Enrollments"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

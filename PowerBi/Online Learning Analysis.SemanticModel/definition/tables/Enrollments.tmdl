@@ -1,0 +1,119 @@
+table Enrollments
+	lineageTag: 703b1237-fc82-4b37-aaf9-511b3eaaf8f7
+
+	measure 'Total Enrollments' = DISTINCTCOUNT(Enrollments[EnrollID])
+		formatString: 0
+		lineageTag: 3d939cd2-2385-4aad-8af4-7c1a83f1c27f
+
+	measure 'Completed Enrollments' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(Enrollments[EnrollID]),
+			    Enrollments[CompletionStatus] = "Completed")
+		formatString: 0
+		lineageTag: b21e64d1-3c3a-470d-8bc4-5442de256d4e
+
+	measure 'Completion Rate' =
+			
+			DIVIDE(
+			    [Completed Enrollments],
+			    [Total Enrollments],
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 9e3c71f0-41d7-4514-a96d-f6d83407b38e
+
+	measure 'Dropped Enrollments' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(Enrollments[EnrollID]),
+			    Enrollments[CompletionStatus] = "Dropped"
+			)
+		formatString: 0
+		lineageTag: edc6d4d6-7759-469a-977b-f8b85a663df0
+
+	measure 'Dropout Rate' =
+			
+			DIVIDE(
+			    [Dropped Enrollments],
+			    [Total Enrollments],
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 82519ed0-60dc-42b5-8f43-5150183b2a4f
+
+	measure 'Active Students' =
+			
+			CALCULATE(
+			    DISTINCTCOUNT(Enrollments[StudentID]),
+			    Enrollments[CompletionStatus] = "In Progress"
+			)
+		formatString: 0
+		lineageTag: 9655159c-f118-42ab-bfba-5dc3afee449f
+
+	column EnrollID
+		dataType: int64
+		formatString: 0
+		lineageTag: a20a17e6-3c2c-4c5a-b39a-98d95b1cbe70
+		summarizeBy: none
+		sourceColumn: EnrollID
+
+		annotation SummarizationSetBy = Automatic
+
+	column StudentID
+		dataType: int64
+		formatString: 0
+		lineageTag: d2d8bc0d-fb19-4d1e-96da-e1acc5d7e0b3
+		summarizeBy: none
+		sourceColumn: StudentID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CourseID
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fc2ce04-0f18-4e79-bdf9-4ef632db8667
+		summarizeBy: none
+		sourceColumn: CourseID
+
+		annotation SummarizationSetBy = Automatic
+
+	column EnrollDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f563e198-37ff-4e71-afa9-b12ae30780b0
+		summarizeBy: none
+		sourceColumn: EnrollDate
+
+		variation Variation
+			isDefault
+			relationship: fe4dceb8-cb87-41fe-a572-f0dfb22c67e0
+			defaultHierarchy: LocalDateTable_cbbcf621-ee77-424a-b8eb-e971115e6cc7.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CompletionStatus
+		dataType: string
+		lineageTag: 7ef2bcf5-27f3-4f32-bf01-d6e23ae3a65e
+		summarizeBy: none
+		sourceColumn: CompletionStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Enrollments = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Databases("Hagoora"),
+				    OnlineLearningDB = Source{[Name="OnlineLearningDB"]}[Data],
+				    dbo_Enrollments = OnlineLearningDB{[Schema="dbo",Item="Enrollments"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(dbo_Enrollments,{"Courses", "Feedback", "Progress", "Students"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

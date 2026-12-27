@@ -1,0 +1,101 @@
+CourseID,CourseName,Instructor,Category,DurationHrs
+15,Responsive Web Design Applied,Peter Smith,Web Development,26
+4,Power BI Dashboards Advanced,Karim Jackson,Data Analytics,48
+68,Interaction Design Bootcamp,Ryan Johnson,Design and UX,38
+84,C Plus Plus Advanced,Sara Roberts,Programming,31
+19,Web Performance Capstone,Lina Ali,Web Development,22
+6,Data Cleaning Professional,Mostafa Gonzalez,Data Analytics,24
+17,Frontend Testing Workshop,Mark Ibrahim,Web Development,32
+64,Design Systems Advanced,Isabella Miller,Design and UX,47
+93,Risk Management Intermediate,Ibrahim Clark,Project Management,35
+11,HTML and CSS Foundations,James Mitchell,Web Development,69
+63,Figma Design Intermediate,Julia Smith,Design and UX,17
+7,Business Analytics Workshop,Nada Sayed,Data Analytics,39
+32,Azure Administration Essentials,Charlotte Roberts,Cloud Computing,57
+72,Content Marketing Essentials,Hagar Wilson,Marketing,32
+83,C Sharp Basics Intermediate,Sara Mitchell,Programming,51
+81,Python Programming Foundations,Ravi Nasser,Programming,60
+80,Customer Segmentation Masterclass,Nour Nasser,Marketing,23
+40,Microservices Design Masterclass,Samir Green,Cloud Computing,28
+10,Advanced SQL Masterclass,Ethan Smith,Data Analytics,46
+3,Python for Data Intermediate,Ali Evans,Data Analytics,27
+71,SEO Strategy Foundations,Mia Thomas,Marketing,13
+34,Docker Containers Advanced,Youssef Mitchell,Cloud Computing,22
+29,Feature Engineering Capstone,Laura Phillips,AI and Machine Learning,56
+1,Excel Analytics Foundations,Mason Campbell,Data Analytics,28
+26,MLOps Foundations Professional,Ahmed Martinez,AI and Machine Learning,76
+79,Copywriting Capstone,James Wright,Marketing,37
+69,User Testing Capstone,Yuki Hassan,Design and UX,42
+92,Scrum Mastery Essentials,John Ibrahim,Project Management,24
+25,Recommendation Systems Applied,Nadia Martin,AI and Machine Learning,38
+28,Model Evaluation Bootcamp,Laura King,AI and Machine Learning,57
+21,Machine Learning Foundations,Mia Taylor,AI and Machine Learning,70
+51,Entrepreneurship Foundations,Ziad Collins,Business,27
+18,Full Stack Projects Bootcamp,Mostafa Campbell,Web Development,21
+33,Google Cloud Basics Intermediate,Peter Anderson,Cloud Computing,19
+52,Financial Modeling Essentials,Anika Lopez,Business,29
+35,Kubernetes Operations Applied,Nasser Young,Cloud Computing,43
+96,Jira Workflows Professional,Hassan Lopez,Project Management,15
+58,CRM Analytics Bootcamp,Julia Martinez,Business,18
+97,Portfolio Management Workshop,Zoe Thomas,Project Management,40
+87,Git and GitHub Workshop,Emily Phillips,Programming,27
+74,Email Marketing Advanced,Seif Nelson,Marketing,16
+65,Product Design Applied,Nour Carter,Design and UX,24
+57,Market Research Workshop,Ryan Mahmoud,Business,18
+31,AWS Foundations Foundations,Lucas Saleh,Cloud Computing,51
+75,Growth Analytics Applied,Nadia Carter,Marketing,9
+27,Generative AI Workshop,Hagar Adams,AI and Machine Learning,27
+59,Business Communication Capstone,Peter Martinez,Business,20
+39,Terraform Infrastructure Capstone,Valeria Clark,Cloud Computing,36
+85,Algorithms Applied,Hana Evans,Programming,69
+54,Operations Management Advanced,Hassan Wilson,Business,17
+77,Marketing Automation Workshop,Yasmin Thomas,Marketing,40
+62,Wireframing Essentials,Mason Scott,Design and UX,26
+86,Data Structures Professional,Robert Brown,Programming,64
+56,Negotiation Professional,Daniel Miller,Business,14
+41,Security Fundamentals Foundations,Seif Gonzalez,Cybersecurity,36
+95,Project Planning Applied,Samir Green,Project Management,33
+91,PMP Preparation Foundations,Salma Parker,Project Management,36
+100,Budget Control Masterclass,Lucas Mitchell,Project Management,13
+16,TypeScript Foundations Professional,Layla Adel,Web Development,54
+12,JavaScript Essentials Essentials,Aya Walker,Web Development,59
+9,Data Storytelling Capstone,Charlotte Anderson,Data Analytics,31
+2,SQL for Analysts Essentials,Priya Campbell,Data Analytics,35
+36,Serverless Apps Professional,Emma Carter,Cloud Computing,41
+14,Node.js APIs Advanced,Salma Hassan,Web Development,31
+53,Product Strategy Intermediate,Emily Lewis,Business,28
+98,Delivery Metrics Bootcamp,Khaled Edwards,Project Management,26
+60,Agile Management Masterclass,Mona Moore,Business,25
+37,Cloud Security Workshop,Julia Parker,Cloud Computing,19
+70,Portfolio Building Masterclass,Ali Lee,Design and UX,32
+30,AI Ethics Masterclass,Valeria Mitchell,AI and Machine Learning,69
+76,Brand Strategy Professional,Farah Adel,Marketing,9
+47,Risk Management Workshop,Hana Evans,Cybersecurity,32
+61,UX Research Foundations,Mei Turner,Design and UX,14
+89,Software Design Capstone,Jason Edwards,Programming,24
+42,Network Defense Essentials,Karim Wilson,Cybersecurity,58
+24,Computer Vision Advanced,Hassan Taylor,AI and Machine Learning,31
+20,API Development Masterclass,Hassan Jackson,Web Development,49
+46,Web Security Professional,Sophia Jackson,Cybersecurity,62
+78,Campaign Measurement Bootcamp,Aisha King,Marketing,34
+13,React Applications Intermediate,Daniel Miller,Web Development,47
+55,Leadership Skills Applied,Priya Parker,Business,16
+66,Accessibility Professional,Olivia Baker,Design and UX,35
+45,Incident Response Applied,Emily Kamal,Cybersecurity,32
+88,Software Testing Bootcamp,Lucas Johnson,Programming,26
+5,Statistics Essentials Applied,Hagar Adel,Data Analytics,24
+50,Secure Coding Masterclass,Kenji Evans,Cybersecurity,55
+73,Social Media Ads Intermediate,Jason Anderson,Marketing,35
+82,Java Development Essentials,Rania Evans,Programming,53
+44,SOC Analytics Advanced,Camila Mitchell,Cybersecurity,34
+23,Natural Language Processing Intermediate,Fatima Kamal,AI and Machine Learning,29
+38,DevOps Pipelines Bootcamp,Ethan Young,Cloud Computing,33
+67,Visual Design Workshop,James Hassan,Design and UX,28
+99,Change Management Capstone,Mostafa Adams,Project Management,10
+43,Ethical Hacking Intermediate,Jason Jackson,Cybersecurity,51
+49,Cloud Threats Capstone,Nour Young,Cybersecurity,57
+94,Stakeholder Management Advanced,Grace Campbell,Project Management,24
+90,API Integration Masterclass,Ali Farouk,Programming,54
+8,Tableau Reporting Bootcamp,Priya Smith,Data Analytics,54
+48,Digital Forensics Bootcamp,Seif Garcia,Cybersecurity,48
+22,Deep Learning Essentials,Amr Scott,AI and Machine Learning,47

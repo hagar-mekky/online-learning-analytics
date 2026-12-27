@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Online Learning Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ae89bd5b-f6c8-436b-acc1-8c2fb1a19a12"
+  }
+}

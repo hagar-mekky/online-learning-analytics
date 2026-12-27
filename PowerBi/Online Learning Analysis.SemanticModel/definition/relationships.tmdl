@@ -1,0 +1,46 @@
+relationship b65730a7-5db5-4116-b37d-eba6c3489d11
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Feedback.FeedbackDate
+	toColumn: LocalDateTable_41c2edeb-af9f-4803-bbab-26ec8cbd0ba6.Date
+
+relationship f2aa72d3-78ae-4d8f-a0de-cba6484ce095
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Progress.ProgressDate
+	toColumn: LocalDateTable_860955be-f226-4c5e-a6a0-26400c662069.Date
+
+relationship f21751ca-354f-4a86-9f3e-ee752d933e65
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Students.JoinDate
+	toColumn: LocalDateTable_0b4438ec-27bd-4a5d-b5af-f84d5671388f.Date
+
+relationship fe4dceb8-cb87-41fe-a572-f0dfb22c67e0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Enrollments.EnrollDate
+	toColumn: LocalDateTable_cbbcf621-ee77-424a-b8eb-e971115e6cc7.Date
+
+relationship 250553f6-9b33-4ac8-ba54-3388b5482b6e
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Feedback.EnrollID
+	toColumn: Enrollments.EnrollID
+
+	annotation PBI_IsFromSource = FS
+
+relationship 3612ba3e-d4b8-4c90-b007-72793f66d7d5
+	fromColumn: Progress.EnrollID
+	toColumn: Enrollments.EnrollID
+
+	annotation PBI_IsFromSource = FS
+
+relationship 31d52e9b-f83b-4fe1-b010-fe4ced9bb4a7
+	fromColumn: Enrollments.CourseID
+	toColumn: Courses.CourseID
+
+	annotation PBI_IsFromSource = FS
+
+relationship 28d0fd27-88eb-4d4a-bbe9-c825bdbb9309
+	fromColumn: Enrollments.StudentID
+	toColumn: Students.StudentID
+
+	annotation PBI_IsFromSource = FS
+

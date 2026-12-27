@@ -1,0 +1,79 @@
+table Students
+	lineageTag: 0c310196-87c5-4706-b5e3-88fe992d4047
+
+	measure 'Total Students' = DISTINCTCOUNT(Students[StudentID])
+		formatString: 0
+		lineageTag: 330a4a89-782d-4116-b4b0-a2a741a92702
+
+	column StudentID
+		dataType: int64
+		formatString: 0
+		lineageTag: 559263c0-e864-45c0-8f2e-f450a875d592
+		summarizeBy: none
+		sourceColumn: StudentID
+
+		annotation SummarizationSetBy = Automatic
+
+	column StudentName
+		dataType: string
+		lineageTag: 9557d71d-4a24-4a5d-b5fb-049191e8d4dd
+		summarizeBy: none
+		sourceColumn: StudentName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: d2754036-0dd9-46ae-b975-511731f6e519
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: 85cef174-df8c-40e7-a8dd-12a894293c6c
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column JoinDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9e0e59d6-5a25-48df-9124-6b7e96dbfb3b
+		summarizeBy: none
+		sourceColumn: JoinDate
+
+		variation Variation
+			isDefault
+			relationship: f21751ca-354f-4a86-9f3e-ee752d933e65
+			defaultHierarchy: LocalDateTable_0b4438ec-27bd-4a5d-b5af-f84d5671388f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Country
+		dataType: string
+		lineageTag: 4fa32b52-64f2-47be-9c17-32807c5ccf95
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Students = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Hagoora", "OnlineLearningDB"),
+				    dbo_Students = Source{[Schema="dbo",Item="Students"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(dbo_Students,{"Enrollments"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

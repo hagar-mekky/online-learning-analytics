@@ -1,0 +1,66 @@
+table Progress
+	lineageTag: e174e04d-eb4e-4f06-beba-1b812e063ee2
+
+	measure 'Average Progress' =
+			
+			AVERAGE(Progress[ProgressPercent])
+		formatString: 0.00
+		lineageTag: 91f65444-25d9-4a9d-b9a6-a2eb5aae5b59
+
+	column ProgressID
+		dataType: int64
+		formatString: 0
+		lineageTag: cde8197a-21be-4edc-85f0-137733622e80
+		summarizeBy: count
+		sourceColumn: ProgressID
+
+		annotation SummarizationSetBy = Automatic
+
+	column EnrollID
+		dataType: int64
+		formatString: 0
+		lineageTag: f426b1d6-4584-4c0f-aeab-bef196375e38
+		summarizeBy: none
+		sourceColumn: EnrollID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProgressDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ed443d8a-ac2d-4bf7-b3cb-f53d0915bfc8
+		summarizeBy: none
+		sourceColumn: ProgressDate
+
+		variation Variation
+			isDefault
+			relationship: f2aa72d3-78ae-4d8f-a0de-cba6484ce095
+			defaultHierarchy: LocalDateTable_860955be-f226-4c5e-a6a0-26400c662069.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ProgressPercent
+		dataType: int64
+		formatString: 0
+		lineageTag: f796a83f-b04f-47d1-8b0c-807a374f3b0c
+		summarizeBy: sum
+		sourceColumn: ProgressPercent
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Progress = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("Hagoora", "OnlineLearningDB"),
+				    dbo_Progress = Source{[Schema="dbo",Item="Progress"]}[Data],
+				    #"Removed Columns" = Table.RemoveColumns(dbo_Progress,{"Enrollments"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

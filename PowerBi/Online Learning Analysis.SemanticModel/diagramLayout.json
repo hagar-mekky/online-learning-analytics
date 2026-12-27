@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 524.67479663403333,
+            "y": -50
+          },
+          "nodeIndex": "Courses",
+          "nodeLineageTag": "46204cc3-ad67-4e94-93ca-a193421c33d7",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 311.43593673673382,
+            "y": 200.1708609067731
+          },
+          "nodeIndex": "Enrollments",
+          "nodeLineageTag": "703b1237-fc82-4b37-aaf9-511b3eaaf8f7",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 52.609526404187363,
+            "y": -49.99374174461957
+          },
+          "nodeIndex": "Feedback",
+          "nodeLineageTag": "82c70446-8bdf-4f01-9eb6-7792122f680c",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 595.608077813965,
+            "y": 446.24934092724288
+          },
+          "nodeIndex": "Progress",
+          "nodeLineageTag": "e174e04d-eb4e-4f06-beba-1b812e063ee2",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 450.33414469081725
+          },
+          "nodeIndex": "Students",
+          "nodeLineageTag": "0c310196-87c5-4706-b5e3-88fe992d4047",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 70.955543900969161,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

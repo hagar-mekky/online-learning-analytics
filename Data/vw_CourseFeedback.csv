@@ -1,0 +1,100 @@
+﻿1,Excel Analytics Foundations,Mason Campbell,Data Analytics,28,4.5,4,10,7,70.00
+2,SQL for Analysts Essentials,Priya Campbell,Data Analytics,35,4.33333333333333,6,13,5,38.46
+3,Python for Data Intermediate,Ali Evans,Data Analytics,27,3.71428571428571,7,16,10,62.50
+4,Power BI Dashboards Advanced,Karim Jackson,Data Analytics,48,4.42857142857143,7,19,4,21.05
+5,Statistics Essentials Applied,Hagar Adel,Data Analytics,24,4.16666666666667,6,14,8,57.14
+6,Data Cleaning Professional,Mostafa Gonzalez,Data Analytics,24,4,7,18,7,38.89
+7,Business Analytics Workshop,Nada Sayed,Data Analytics,39,3.75,4,16,4,25.00
+8,Tableau Reporting Bootcamp,Priya Smith,Data Analytics,54,3.8,5,12,4,33.33
+9,Data Storytelling Capstone,Charlotte Anderson,Data Analytics,31,4.6,5,13,5,38.46
+10,Advanced SQL Masterclass,Ethan Smith,Data Analytics,46,4.5,4,10,3,30.00
+11,HTML and CSS Foundations,James Mitchell,Web Development,69,3.375,8,15,4,26.67
+12,JavaScript Essentials Essentials,Aya Walker,Web Development,59,4,13,18,9,50.00
+13,React Applications Intermediate,Daniel Miller,Web Development,47,4.14285714285714,7,17,7,41.18
+14,Node.js APIs Advanced,Salma Hassan,Web Development,31,4.42857142857143,7,14,5,35.71
+15,Responsive Web Design Applied,Peter Smith,Web Development,26,3,5,18,6,33.33
+16,TypeScript Foundations Professional,Layla Adel,Web Development,54,4,5,14,4,28.57
+17,Frontend Testing Workshop,Mark Ibrahim,Web Development,32,3.33333333333333,9,21,5,23.81
+18,Full Stack Projects Bootcamp,Mostafa Campbell,Web Development,21,3.2,5,17,3,17.65
+19,Web Performance Capstone,Lina Ali,Web Development,22,4.71428571428571,7,14,9,64.29
+20,API Development Masterclass,Hassan Jackson,Web Development,49,3.125,8,15,7,46.67
+21,Machine Learning Foundations,Mia Taylor,AI and Machine Learning,70,4.5,4,10,2,20.00
+22,Deep Learning Essentials,Amr Scott,AI and Machine Learning,47,3.22222222222222,9,15,6,40.00
+23,Natural Language Processing Intermediate,Fatima Kamal,AI and Machine Learning,29,4.11111111111111,9,21,8,38.10
+24,Computer Vision Advanced,Hassan Taylor,AI and Machine Learning,31,4,4,10,2,20.00
+25,Recommendation Systems Applied,Nadia Martin,AI and Machine Learning,38,4.42857142857143,7,14,6,42.86
+26,MLOps Foundations Professional,Ahmed Martinez,AI and Machine Learning,76,4.28571428571429,7,14,7,50.00
+27,Generative AI Workshop,Hagar Adams,AI and Machine Learning,27,4.22222222222222,9,15,10,66.67
+28,Model Evaluation Bootcamp,Laura King,AI and Machine Learning,57,4.36363636363636,11,19,10,52.63
+29,Feature Engineering Capstone,Laura Phillips,AI and Machine Learning,56,4.4,5,15,5,33.33
+30,AI Ethics Masterclass,Valeria Mitchell,AI and Machine Learning,69,2.33333333333333,6,18,2,11.11
+31,AWS Foundations Foundations,Lucas Saleh,Cloud Computing,51,3.875,8,18,5,27.78
+32,Azure Administration Essentials,Charlotte Roberts,Cloud Computing,57,3.57142857142857,7,21,7,33.33
+33,Google Cloud Basics Intermediate,Peter Anderson,Cloud Computing,19,3.75,8,12,6,50.00
+34,Docker Containers Advanced,Youssef Mitchell,Cloud Computing,22,3.875,8,12,4,33.33
+35,Kubernetes Operations Applied,Nasser Young,Cloud Computing,43,4.5,6,13,7,53.85
+36,Serverless Apps Professional,Emma Carter,Cloud Computing,41,3.16666666666667,6,14,3,21.43
+37,Cloud Security Workshop,Julia Parker,Cloud Computing,19,4.16666666666667,6,12,6,50.00
+38,DevOps Pipelines Bootcamp,Ethan Young,Cloud Computing,33,3.14285714285714,7,18,2,11.11
+39,Terraform Infrastructure Capstone,Valeria Clark,Cloud Computing,36,3.75,8,21,9,42.86
+40,Microservices Design Masterclass,Samir Green,Cloud Computing,28,4.25,8,17,9,52.94
+41,Security Fundamentals Foundations,Seif Gonzalez,Cybersecurity,36,3.6,10,18,9,50.00
+42,Network Defense Essentials,Karim Wilson,Cybersecurity,58,3.8,5,12,6,50.00
+43,Ethical Hacking Intermediate,Jason Jackson,Cybersecurity,51,4,9,15,4,26.67
+44,SOC Analytics Advanced,Camila Mitchell,Cybersecurity,34,3.81818181818182,11,15,9,60.00
+45,Incident Response Applied,Emily Kamal,Cybersecurity,32,4.25,8,14,7,50.00
+46,Web Security Professional,Sophia Jackson,Cybersecurity,62,4.4,5,13,3,23.08
+47,Risk Management Workshop,Hana Evans,Cybersecurity,32,4.2,5,17,8,47.06
+48,Digital Forensics Bootcamp,Seif Garcia,Cybersecurity,48,3.5,6,16,6,37.50
+49,Cloud Threats Capstone,Nour Young,Cybersecurity,57,4.14285714285714,7,14,5,35.71
+50,Secure Coding Masterclass,Kenji Evans,Cybersecurity,55,4.6,5,14,8,57.14
+51,Entrepreneurship Foundations,Ziad Collins,Business,27,4,4,13,5,38.46
+52,Financial Modeling Essentials,Anika Lopez,Business,29,3.77777777777778,9,13,6,46.15
+53,Product Strategy Intermediate,Emily Lewis,Business,28,3.88888888888889,9,22,8,36.36
+54,Operations Management Advanced,Hassan Wilson,Business,17,3.71428571428571,7,17,5,29.41
+55,Leadership Skills Applied,Priya Parker,Business,16,3.55555555555556,9,13,5,38.46
+56,Negotiation Professional,Daniel Miller,Business,14,4.33333333333333,6,14,4,28.57
+57,Market Research Workshop,Ryan Mahmoud,Business,18,4,5,15,7,46.67
+58,CRM Analytics Bootcamp,Julia Martinez,Business,18,3.8,5,9,5,55.56
+59,Business Communication Capstone,Peter Martinez,Business,20,3.85714285714286,7,11,6,54.55
+60,Agile Management Masterclass,Mona Moore,Business,25,4.16666666666667,6,12,5,41.67
+61,UX Research Foundations,Mei Turner,Design and UX,14,4,13,20,11,55.00
+62,Wireframing Essentials,Mason Scott,Design and UX,26,3.66666666666667,9,16,7,43.75
+63,Figma Design Intermediate,Julia Smith,Design and UX,17,4.16666666666667,6,16,8,50.00
+64,Design Systems Advanced,Isabella Miller,Design and UX,47,3.5,4,10,6,60.00
+65,Product Design Applied,Nour Carter,Design and UX,24,3.75,8,16,5,31.25
+66,Accessibility Professional,Olivia Baker,Design and UX,35,3.28571428571429,7,12,4,33.33
+67,Visual Design Workshop,James Hassan,Design and UX,28,3.57142857142857,7,16,5,31.25
+68,Interaction Design Bootcamp,Ryan Johnson,Design and UX,38,4.25,4,12,6,50.00
+69,User Testing Capstone,Yuki Hassan,Design and UX,42,4.3,10,19,8,42.11
+70,Portfolio Building Masterclass,Ali Lee,Design and UX,32,3.75,8,12,6,50.00
+71,SEO Strategy Foundations,Mia Thomas,Marketing,13,3.55555555555556,9,19,5,26.32
+72,Content Marketing Essentials,Hagar Wilson,Marketing,32,3.66666666666667,3,9,3,33.33
+73,Social Media Ads Intermediate,Jason Anderson,Marketing,35,3.85714285714286,7,14,4,28.57
+74,Email Marketing Advanced,Seif Nelson,Marketing,16,4.625,8,14,8,57.14
+75,Growth Analytics Applied,Nadia Carter,Marketing,9,3.875,8,15,5,33.33
+76,Brand Strategy Professional,Farah Adel,Marketing,9,4.4,5,18,6,33.33
+77,Marketing Automation Workshop,Yasmin Thomas,Marketing,40,3.5,4,12,5,41.67
+78,Campaign Measurement Bootcamp,Aisha King,Marketing,34,3.5,6,10,4,40.00
+79,Copywriting Capstone,James Wright,Marketing,37,2.66666666666667,6,15,4,26.67
+80,Customer Segmentation Masterclass,Nour Nasser,Marketing,23,3.71428571428571,7,12,8,66.67
+81,Python Programming Foundations,Ravi Nasser,Programming,60,3.75,8,17,6,35.29
+82,Java Development Essentials,Rania Evans,Programming,53,3.5,8,20,5,25.00
+83,C Sharp Basics Intermediate,Sara Mitchell,Programming,51,4.2,5,14,4,28.57
+84,C Plus Plus Advanced,Sara Roberts,Programming,31,4.1,10,17,9,52.94
+85,Algorithms Applied,Hana Evans,Programming,69,4.28571428571429,7,15,5,33.33
+86,Data Structures Professional,Robert Brown,Programming,64,3.9,10,18,7,38.89
+87,Git and GitHub Workshop,Emily Phillips,Programming,27,3.25,8,13,6,46.15
+88,Software Testing Bootcamp,Lucas Johnson,Programming,26,4.33333333333333,3,10,3,30.00
+89,Software Design Capstone,Jason Edwards,Programming,24,3.85714285714286,7,13,5,38.46
+90,API Integration Masterclass,Ali Farouk,Programming,54,4.57142857142857,7,14,5,35.71
+91,PMP Preparation Foundations,Salma Parker,Project Management,36,4.11111111111111,9,14,7,50.00
+92,Scrum Mastery Essentials,John Ibrahim,Project Management,24,3.2,5,18,2,11.11
+93,Risk Management Intermediate,Ibrahim Clark,Project Management,35,4,11,16,10,62.50
+94,Stakeholder Management Advanced,Grace Campbell,Project Management,24,4.2,5,11,4,36.36
+95,Project Planning Applied,Samir Green,Project Management,33,4.57142857142857,7,15,5,33.33
+96,Jira Workflows Professional,Hassan Lopez,Project Management,15,3.83333333333333,6,22,5,22.73
+97,Portfolio Management Workshop,Zoe Thomas,Project Management,40,4.625,8,19,7,36.84
+98,Delivery Metrics Bootcamp,Khaled Edwards,Project Management,26,4.22222222222222,9,19,11,57.89
+99,Change Management Capstone,Mostafa Adams,Project Management,10,3.75,8,13,7,53.85
+100,Budget Control Masterclass,Lucas Mitchell,Project Management,13,4.2,10,15,5,33.33
